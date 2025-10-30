@@ -1,0 +1,23 @@
+#include <stdio.h>
+#include <math.h>
+#include <stdlib.h>
+int main()
+{
+int A,B,C;
+printf("entrez les nmbrs svp");
+scanf("%d %d",&A,&B);
+while( B==0){
+printf("entrez un nombre different de 0");// pou l obtention des valeurs//
+scanf("%d",&B);} 
+while(A%B!=0){// verification du condition B different a 0//
+C=A%B;
+printf("les étapes sont les suivantes:");//l affichage des etapes //
+printf("%d%%%d=%d\n",A,B,C);
+A=B;
+B=C;
+}
+printf("le pgcd est %d\n",B);//l affichage du resultat//
+if (B==1)
+printf("les deux entiers sont premiers entre eux");
+    return 0;
+}
